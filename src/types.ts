@@ -12,12 +12,12 @@ export interface MediaRootConfig {
 }
 
 /** Rule on/off and optional severity override. */
-export interface RuleConfigEntry {
+interface RuleConfigEntry {
   enabled?: boolean;
   severity?: IssueSeverity;
 }
 
-export type RulesConfig = Record<string, RuleConfigEntry>;
+type RulesConfig = Record<string, RuleConfigEntry>;
 
 /** Loaded and merged config. */
 export interface Config {
@@ -62,7 +62,7 @@ export interface ScanResult {
 /** Severity for issues. */
 export type IssueSeverity = "info" | "warning" | "error";
 
-export type IssueKind =
+type IssueKind =
   | "orphaned-file"
   | "missing-companion"
   | "duplicate-file"
